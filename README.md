@@ -19,7 +19,7 @@
 - 🔧 Simulation & Prototyping Engineer at **Rivon**.
 - 🎓 B.Eng. graduate from **Yıldız Technical University**.
 - 🧠 Passionate about **Physics-Informed Neural Networks (PINNs)** and intelligent simulation workflows.
-- 🌐 Explore my work and projects: **[mhmdafshar.vercel.app](https://mhmdafshar.vercel.app/)**.
+- 🌐 Explore my work and projects: **[mhmdafshar.vercel.app](https://afsharr.xyz/)**.
 
 ---
 
