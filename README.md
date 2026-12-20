@@ -23,6 +23,15 @@
 
 ---
 
+## 📌 Featured Projects
+
+| Project | What it is |
+|---|---|
+| [**openfoam-viscous-flow**](https://github.com/Radinium/openfoam-viscous-flow) | Verifying OpenFOAM against textbook analytical solutions (potential flow, Stokes, Couette, Blasius) with grid studies and notebooks. [Worked problems](https://radinium.github.io/openfoam-viscous-flow/) |
+| [**FreeCAD-BendSim**](https://github.com/Radinium/FreeCAD_BendSim) | Open-source FreeCAD workbench for press brake simulation, bend sequencing and collision detection. |
+
+---
+
 ## 🧰 Tech Stack & Tools
 
 ### Simulation
